@@ -1,0 +1,10 @@
+.show{
+    margin : 3rem
+}
+
+.msg{
+    background-color: aqua;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 10px;
+ }
